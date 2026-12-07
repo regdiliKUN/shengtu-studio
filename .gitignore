@@ -1,0 +1,32 @@
+# 本机配置（可能含 HF Token），绝不提交
+config.json
+
+# 运行环境、模型、出图、日志（体积大或含个人数据）
+/runtime
+/models
+/模型库
+outputs/
+logs/
+cache/
+
+# 编译产物（用 tools/build.py 生成）
+*.exe
+/生图工坊.ico
+tools/*_out.txt
+tools/requirements.backup-*.txt
+
+# Python
+__pycache__/
+*.pyc
+
+# 测试输出、本机测试用例与日志
+tests/out_*/
+tests/*.log
+tests/spec_*.json
+!tests/spec_example.json
+
+# 本机使用笔记
+使用说明.md
+
+# 本机效果拼图（含个人模型的渲染，不公开）
+tests/示例效果.png

@@ -1,0 +1,6 @@
+{"model": "models/FLUX.2-klein-4B", "opts": {"memory_mode": "auto"},
+ "out_dir": "tests/out_example",
+ "jobs": [
+  {"name": "t2i_en", "params": {"prompt": "A cute ceramic figurine of a red panda wearing a tiny wizard hat, sitting on a stack of old books, soft studio lighting, product photography", "width": 1024, "height": 1024, "steps": 4, "seed": 42, "count": 1}},
+  {"name": "t2i_zh", "params": {"prompt": "一只穿着汉服的橘猫站在樱花树下，水彩画风格，柔和的春日光线", "width": 1024, "height": 1024, "steps": 4, "seed": 7, "count": 1}}
+ ]}

@@ -1,0 +1,14 @@
+# ShengTu Studio runtime packages (torch/torchvision are installed separately from the PyTorch CUDA index)
+diffusers==0.43.0
+transformers==5.26.0
+accelerate
+safetensors
+huggingface_hub
+hf_xet
+PySide6_Essentials==6.12.1
+PyOpenGL
+trimesh
+pillow
+numpy
+psutil
+requests

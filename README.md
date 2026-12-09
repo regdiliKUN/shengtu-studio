@@ -100,7 +100,7 @@ tests/                       内核端到端、界面、3D 取景等测试脚本
 
 ## 许可
 
-代码以 [MIT License](LICENSE) 开源。模型不包含在本仓库，各自遵循自己的许可（例如 Qwen-Image-2.1 为 Qwen Research License，仅限非商用；FLUX.2-klein-4B 为 Apache-2.0）。使用生成内容请遵守所用模型的许可和当地法律。
+代码以 [GNU AGPL-3.0 License](LICENSE) 开源。模型不包含在本仓库，各自遵循自己的许可（例如 Qwen-Image-2.1 为 Qwen Research License，仅限非商用；FLUX.2-klein-4B 为 Apache-2.0）。使用生成内容请遵守所用模型的许可和当地法律。
 
 ---
 

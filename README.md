@@ -1,3 +1,5 @@
+**简体中文** | [English](README.en.md) | [日本語](README.ja.md)
+
 <p align="center"><img src="app/assets/icon_256.png" width="128" alt="生图工坊"></p>
 
 <h1 align="center">生图工坊 · ShengTu Studio</h1>
@@ -104,4 +106,4 @@ tests/                       内核端到端、界面、3D 取景等测试脚本
 
 ---
 
-**English** — ShengTu Studio is a local Windows image-generation app with a swappable model "kernel". Inputs: text, one or many reference images, 3D models (OBJ / STL / GLB … captured as clay, normal, depth or line-art views), sketches with pen pressure, and red-circle annotations. Any diffusers-format model folder works as a kernel; its capabilities are detected from the pipeline signature. It ships with a model manager (HuggingFace / hf-mirror / ModelScope downloads with resume and SHA256 checks), automatic VRAM planning, seam-free VAE decoding, history with one-click settings restore, and a native exe launcher. Tested with Qwen-Image-2.1 and FLUX.2-klein-4B on an RTX 4090. Code is MIT; models keep their own licenses.
+**English** — ShengTu Studio is a local Windows image-generation app with a swappable model "kernel". Inputs: text, one or many reference images, 3D models (OBJ / STL / GLB … captured as clay, normal, depth or line-art views), sketches with pen pressure, and red-circle annotations. Any diffusers-format model folder works as a kernel; its capabilities are detected from the pipeline signature. It ships with a model manager (HuggingFace / hf-mirror / ModelScope downloads with resume and SHA256 checks), automatic VRAM planning, seam-free VAE decoding, history with one-click settings restore, and a native exe launcher. Tested with Qwen-Image-2.1 and FLUX.2-klein-4B on an RTX 4090. Code is AGPL-3.0; models keep their own licenses.
